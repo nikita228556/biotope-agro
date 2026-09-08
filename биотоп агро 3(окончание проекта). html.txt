@@ -1,0 +1,2362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Биотоп Агро — Комбикормовые заводы и линии гранулирования под ключ</title>
+    
+    <!-- SEO мета-теги (будут динамически обновляться через JS) -->
+    <meta name="description" content="Биотоп Агро — проектирование, производство и монтаж комбикормовых заводов и линий гранулирования под ключ. Оборудование для сельского хозяйства. Прайс-лист." />
+    <meta name="keywords" content="комбикормовый завод, линия гранулирования, оборудование для сельского хозяйства, смесители, весы, дозаторы, Биотоп Агро" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://biotop-agro.ru/" />
+    
+    <!-- Open Graph для соцсетей -->
+    <meta property="og:title" content="Биотоп Агро — Комбикормовые заводы и линии гранулирования под ключ" />
+    <meta property="og:description" content="Проектирование, производство, монтаж и сервис оборудования для сельского хозяйства. Прайс-лист." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://biotop-agro.ru/" />
+    
+    <!-- JSON-LD структурированные данные для SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Биотоп Агро",
+        "description": "Проектирование, производство и монтаж комбикормовых заводов и линий гранулирования под ключ",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Пушкина 117",
+            "addressLocality": "Арзамас",
+            "addressRegion": "Нижегородская область",
+            "postalCode": "607220",
+            "addressCountry": "RU"
+        },
+        "telephone": "+7 (831) 212-81-00",
+        "email": "info@biotop-agro.ru",
+        "url": "https://biotop-agro.ru/"
+    }
+    </script>
+
+    <style>
+        /* ===== Глобальные переменные ===== */
+        :root {
+            --black: #0a0a0a;
+            --dark-gray: #161616;
+            --medium-gray: #2a2a2a;
+            --light-gray: #999;
+            --yellow: #ffd700;
+            --yellow-hover: #ffed4a;
+            --yellow-dark: #e6c200;
+            --white: #ffffff;
+            --text-light: #e0e0e0;
+            --gradient-yellow: linear-gradient(135deg, #ffd700 0%, #ffb700 100%);
+            --shadow-yellow: 0 10px 30px rgba(255, 215, 0, 0.3);
+            --border-radius: 12px;
+            --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            --success-green: #4caf50;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            background-color: var(--black);
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            color: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== ВОДЯНЫЕ ЗНАКИ ===== */
+        .watermark {
+            position: fixed;
+            font-size: 90px;
+            font-weight: 900;
+            color: #ffffff;
+            opacity: 0.06;
+            white-space: nowrap;
+            letter-spacing: 15px;
+            text-transform: uppercase;
+            pointer-events: none;
+            z-index: 9999;
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.1);
+            user-select: none;
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+            transform: rotate(-30deg);
+        }
+
+        .watermark-1 {
+            top: 5%;
+            left: -5%;
+        }
+
+        .watermark-2 {
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-30deg);
+            font-size: 110px;
+            opacity: 0.08;
+            letter-spacing: 20px;
+        }
+
+        .watermark-3 {
+            bottom: 5%;
+            right: -5%;
+            transform: rotate(-30deg);
+        }
+
+        @media (max-width: 768px) {
+            .watermark {
+                font-size: 40px;
+                letter-spacing: 8px;
+                opacity: 0.05;
+            }
+            .watermark-2 {
+                font-size: 50px;
+                letter-spacing: 10px;
+            }
+            .watermark-1 {
+                top: 2%;
+                left: -10%;
+            }
+            .watermark-3 {
+                bottom: 2%;
+                right: -10%;
+            }
+        }
+
+        /* ===== ШАПКА ===== */
+        .header {
+            background-color: var(--black);
+            padding: 10px 0;
+            border-bottom: 3px solid var(--yellow);
+            position: relative;
+            z-index: 10;
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            gap: 15px;
+            min-width: max-content;
+        }
+
+        .logo-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-shrink: 0;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .logo-wrapper:hover {
+            transform: scale(1.02);
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-yellow);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--black);
+            font-weight: 900;
+            box-shadow: 0 3px 10px rgba(255, 215, 0, 0.3);
+            animation: pulse-icon 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse-icon {
+            0%, 100% { box-shadow: 0 3px 10px rgba(255, 215, 0, 0.3); }
+            50% { box-shadow: 0 3px 25px rgba(255, 215, 0, 0.6); }
+        }
+
+        .logo-text h1 {
+            font-size: 20px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .logo-text h1 .yellow {
+            color: var(--yellow);
+        }
+
+        .header-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: nowrap;
+            font-size: 13px;
+            flex-shrink: 0;
+        }
+
+        .header-info-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            white-space: nowrap;
+            color: var(--text-light);
+        }
+
+        .header-info-item .icon {
+            font-size: 14px;
+            animation: float-icon 3s ease-in-out infinite;
+        }
+
+        @keyframes float-icon {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-3px); }
+        }
+
+        .header-phone {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--yellow);
+            text-decoration: none;
+            white-space: nowrap;
+            flex-shrink: 0;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .header-phone:hover {
+            color: var(--yellow-hover);
+            transform: scale(1.05);
+        }
+
+        .header-phone::after {
+            content: '📞';
+            margin-left: 5px;
+            animation: shake-phone 1.5s ease-in-out infinite;
+        }
+
+        @keyframes shake-phone {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-10deg); }
+            75% { transform: rotate(10deg); }
+        }
+
+        .header-divider {
+            height: 3px;
+            background: var(--gradient-yellow);
+            position: relative;
+            overflow: hidden;
+            z-index: 10;
+        }
+
+        .header-divider::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            100% { left: 200%; }
+        }
+
+        /* ===== НАВИГАЦИЯ ===== */
+        .main-nav {
+            background: rgba(13, 13, 13, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--medium-gray);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .main-nav .container {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            flex-wrap: nowrap;
+            gap: 0;
+            padding: 0;
+            min-width: max-content;
+            margin: 0 auto;
+        }
+
+        .main-nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            padding: 12px 18px;
+            font-size: 13px;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+            flex-shrink: 0;
+            cursor: pointer;
+            border: none;
+            background: none;
+            font-family: inherit;
+        }
+
+        .main-nav a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-yellow);
+            transition: var(--transition);
+            transform: translateX(-50%);
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            color: var(--yellow);
+        }
+
+        .main-nav a:hover::after,
+        .main-nav a.active::after {
+            width: 100%;
+        }
+
+        /* ===== СТРАНИЦЫ (роутинг) ===== */
+        .page {
+            display: none;
+            opacity: 0;
+            animation: fadeInPage 0.5s ease forwards;
+        }
+
+        .page.active {
+            display: block;
+        }
+
+        @keyframes fadeInPage {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== ГЛАВНАЯ СТРАНИЦА ===== */
+        /* Hero */
+        .hero {
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            padding: 80px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 215, 0, 0.02) 0%, transparent 70%);
+            animation: rotateGlow 20s linear infinite;
+        }
+
+        @keyframes rotateGlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h2 .highlight {
+            color: var(--yellow);
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+            display: block;
+            font-size: 32px;
+            margin-top: 10px;
+            animation: textGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes textGlow {
+            0%, 100% { text-shadow: 0 0 30px rgba(255, 215, 0, 0.5); }
+            50% { text-shadow: 0 0 60px rgba(255, 215, 0, 0.8), 0 0 100px rgba(255, 215, 0, 0.3); }
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 2;
+            font-weight: 500;
+        }
+
+        .hero-description {
+            font-size: 16px;
+            color: var(--light-gray);
+            max-width: 600px;
+            margin: 0 auto 40px;
+            position: relative;
+            z-index: 2;
+            line-height: 1.8;
+        }
+
+        .btn-primary {
+            background: var(--gradient-yellow);
+            color: var(--black);
+            padding: 18px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            z-index: 2;
+            box-shadow: var(--shadow-yellow);
+            animation: glowBtn 2s ease-in-out infinite;
+        }
+
+        @keyframes glowBtn {
+            0%, 100% { box-shadow: 0 10px 30px rgba(255, 215, 0, 0.3); }
+            50% { box-shadow: 0 10px 50px rgba(255, 215, 0, 0.6); }
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px) scale(1.02);
+            background: linear-gradient(135deg, #ffed4a 0%, #ffd700 100%);
+        }
+
+        /* ===== ТАБЛИЦЫ НА ГЛАВНОЙ ===== */
+        .main-tables {
+            padding: 60px 0;
+            background: linear-gradient(180deg, #0d0d0d 0%, #1a1a1a 100%);
+        }
+
+        .main-tables .section-title {
+            font-size: 32px;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+            color: var(--yellow);
+        }
+
+        .main-tables .section-subtitle {
+            text-align: center;
+            color: var(--light-gray);
+            font-size: 16px;
+            margin-bottom: 40px;
+        }
+
+        .main-table-wrap {
+            overflow-x: auto;
+            margin-bottom: 40px;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--medium-gray);
+            background: var(--dark-gray);
+            transition: var(--transition);
+        }
+
+        .main-table-wrap:hover {
+            border-color: var(--yellow);
+            box-shadow: 0 5px 30px rgba(255, 215, 0, 0.05);
+        }
+
+        .main-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            min-width: 500px;
+        }
+
+        .main-table thead {
+            background: var(--gradient-yellow);
+            color: var(--black);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .main-table thead th {
+            padding: 14px 18px;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .main-table tbody td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #2a2a2a;
+            color: var(--text-light);
+            vertical-align: middle;
+        }
+
+        .main-table tbody tr {
+            transition: var(--transition);
+        }
+
+        .main-table tbody tr:hover {
+            background: rgba(255, 215, 0, 0.06);
+        }
+
+        .main-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .main-table .highlight-number {
+            font-weight: 900;
+            color: var(--yellow);
+            font-size: 18px;
+            white-space: nowrap;
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .main-table .highlight-text {
+            color: var(--text-light);
+            line-height: 1.5;
+        }
+
+        /* About */
+        .about {
+            padding: 80px 0;
+            background: #0a0a0a;
+            position: relative;
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: var(--gradient-yellow);
+            margin: 20px auto 0;
+            border-radius: 3px;
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto 60px;
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .about-content p {
+            margin-bottom: 20px;
+        }
+
+        /* Contact form */
+        .contact-form {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 100%);
+            position: relative;
+        }
+
+        .form-container {
+            max-width: 500px;
+            margin: 0 auto;
+            background: rgba(26, 26, 26, 0.95);
+            border: 2px solid var(--yellow);
+            border-radius: 20px;
+            padding: 50px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .form-container::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: var(--gradient-yellow);
+            border-radius: 20px;
+            opacity: 0.1;
+            z-index: -1;
+            animation: borderGlow 3s ease-in-out infinite;
+        }
+
+        @keyframes borderGlow {
+            0%, 100% { opacity: 0.1; }
+            50% { opacity: 0.3; }
+        }
+
+        .form-title {
+            font-size: 28px;
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+        }
+
+        .form-subtitle {
+            text-align: center;
+            color: var(--light-gray);
+            margin-bottom: 35px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-light);
+        }
+
+        .form-group label .required {
+            color: var(--yellow);
+            margin-left: 3px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 18px;
+            background: #0d0d0d;
+            border: 2px solid #333;
+            border-radius: 10px;
+            color: var(--white);
+            font-size: 16px;
+            transition: var(--transition);
+            outline: none;
+            font-family: inherit;
+        }
+
+        .form-group select {
+            appearance: none;
+            cursor: pointer;
+        }
+
+        .form-group select option {
+            background: var(--dark-gray);
+            color: var(--white);
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--yellow);
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+            background: #1a1a1a;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-group input.success {
+            border-color: var(--success-green);
+            box-shadow: 0 0 20px rgba(76, 175, 80, 0.3);
+        }
+
+        .form-checkbox {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .form-checkbox input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin-top: 3px;
+            flex-shrink: 0;
+            cursor: pointer;
+            accent-color: var(--yellow);
+        }
+
+        .form-checkbox label {
+            font-size: 13px;
+            color: var(--light-gray);
+            line-height: 1.5;
+            cursor: pointer;
+        }
+
+        .form-checkbox label a {
+            color: var(--yellow);
+            text-decoration: none;
+        }
+
+        .form-checkbox label a:hover {
+            text-decoration: underline;
+        }
+
+        .btn-submit {
+            width: 100%;
+            background: var(--gradient-yellow);
+            color: var(--black);
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            box-shadow: var(--shadow-yellow);
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.5);
+            background: linear-gradient(135deg, #ffed4a 0%, #ffd700 100%);
+        }
+
+        .btn-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .success-message {
+            display: none;
+            background: rgba(76, 175, 80, 0.15);
+            border: 2px solid var(--success-green);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 20px;
+            color: var(--success-green);
+            font-weight: 600;
+            animation: fadeInUp 0.5s ease;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+
+        .success-message .checkmark {
+            font-size: 40px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ===== СТРАНИЦА ПРАЙС-ЛИСТ ===== */
+        .price-hero {
+            background: radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                        linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .price-hero h2 {
+            font-size: 38px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .price-hero h2 .highlight {
+            color: var(--yellow);
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+        }
+
+        .price-hero p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-top: 12px;
+        }
+
+        .price-section {
+            padding: 50px 0 80px;
+            background: #0a0a0a;
+        }
+
+        .price-section .section-title {
+            font-size: 30px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            color: var(--yellow);
+            text-transform: uppercase;
+            letter-spacing: -0.5px;
+        }
+
+        .price-section .section-desc {
+            color: var(--light-gray);
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        .table-wrap {
+            overflow-x: auto;
+            margin-bottom: 50px;
+            border-radius: var(--border-radius);
+            border: 1px solid var(--medium-gray);
+            background: var(--dark-gray);
+            transition: var(--transition);
+        }
+
+        .table-wrap:hover {
+            border-color: var(--yellow);
+            box-shadow: 0 5px 30px rgba(255, 215, 0, 0.05);
+        }
+
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            min-width: 600px;
+        }
+
+        .price-table thead {
+            background: var(--gradient-yellow);
+            color: var(--black);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .price-table thead th {
+            padding: 16px 18px;
+            text-align: left;
+            white-space: nowrap;
+        }
+
+        .price-table tbody td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #2a2a2a;
+            color: var(--text-light);
+            vertical-align: middle;
+        }
+
+        .price-table tbody tr {
+            transition: var(--transition);
+        }
+
+        .price-table tbody tr:hover {
+            background: rgba(255, 215, 0, 0.06);
+            transform: scale(1.01);
+        }
+
+        .price-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+
+        .price-table .price {
+            font-weight: 700;
+            color: var(--yellow);
+            white-space: nowrap;
+            position: relative;
+        }
+
+        .price-table .price::before {
+            content: '₽';
+            margin-right: 3px;
+        }
+
+        .price-table .note {
+            color: var(--light-gray);
+            font-size: 13px;
+            font-style: italic;
+        }
+
+        .info-block {
+            background: var(--dark-gray);
+            border-left: 4px solid var(--yellow);
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            padding: 25px 30px;
+            margin-top: 20px;
+            transition: var(--transition);
+        }
+
+        .info-block:hover {
+            border-left-color: var(--yellow-hover);
+            box-shadow: 0 5px 30px rgba(255, 215, 0, 0.05);
+        }
+
+        .info-block p {
+            margin-bottom: 6px;
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        .info-block strong {
+            color: var(--yellow);
+        }
+
+        .info-block .phone-list {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .info-block .phone-list a {
+            color: var(--yellow);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: var(--transition);
+        }
+
+        .info-block .phone-list a:hover {
+            color: var(--yellow-hover);
+            text-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+            transform: scale(1.05);
+        }
+
+        /* ===== СТРАНИЦА КАТАЛОГА ===== */
+        .catalog-hero {
+            background: radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                        linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .catalog-hero h2 {
+            font-size: 38px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .catalog-hero h2 .highlight {
+            color: var(--yellow);
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+        }
+
+        .catalog-hero p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-top: 12px;
+        }
+
+        .catalog-section {
+            padding: 50px 0 80px;
+            background: #0a0a0a;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .catalog-item {
+            background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+            border: 1px solid var(--medium-gray);
+            border-radius: var(--border-radius);
+            padding: 30px 25px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            cursor: default;
+        }
+
+        .catalog-item:hover {
+            border-color: var(--yellow);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.1);
+        }
+
+        .catalog-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 4px;
+            height: 100%;
+            background: var(--gradient-yellow);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .catalog-item:hover::before {
+            opacity: 1;
+        }
+
+        .catalog-item .icon {
+            font-size: 32px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .catalog-item h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--yellow);
+            margin-bottom: 12px;
+            letter-spacing: -0.3px;
+        }
+
+        .catalog-item p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        .catalog-item .btn-order {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background: var(--gradient-yellow);
+            color: var(--black);
+            border: none;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .catalog-item .btn-order:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+        }
+
+        /* ===== СТРАНИЦА ПРОЕКТЫ ===== */
+        .projects-hero {
+            background: radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                        linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .projects-hero h2 {
+            font-size: 38px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .projects-hero h2 .highlight {
+            color: var(--yellow);
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+        }
+
+        .projects-hero p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-top: 12px;
+        }
+
+        .projects-section {
+            padding: 50px 0 80px;
+            background: #0a0a0a;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .project-card {
+            background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+            border: 1px solid var(--medium-gray);
+            border-radius: var(--border-radius);
+            padding: 30px 25px;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+            cursor: default;
+            text-align: center;
+        }
+
+        .project-card:hover {
+            border-color: var(--yellow);
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(255, 215, 0, 0.1);
+        }
+
+        .project-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--gradient-yellow);
+            opacity: 0;
+            transition: var(--transition);
+        }
+
+        .project-card:hover::before {
+            opacity: 1;
+        }
+
+        .project-card .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .project-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--yellow);
+            margin-bottom: 12px;
+            letter-spacing: -0.3px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            color: var(--text-light);
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        .project-card .btn-order {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 25px;
+            background: var(--gradient-yellow);
+            color: var(--black);
+            border: none;
+            border-radius: 25px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .project-card .btn-order:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+        }
+
+        /* ===== СТРАНИЦА О КОМПАНИИ ===== */
+        .about-hero {
+            background: radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 50%, rgba(255, 215, 0, 0.03) 0%, transparent 50%),
+                        linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            padding: 60px 0 40px;
+            text-align: center;
+        }
+
+        .about-hero h2 {
+            font-size: 38px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .about-hero h2 .highlight {
+            color: var(--yellow);
+            text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+        }
+
+        .about-hero p {
+            font-size: 18px;
+            color: var(--text-light);
+            margin-top: 12px;
+        }
+
+        .about-page-section {
+            padding: 50px 0 80px;
+            background: #0a0a0a;
+        }
+
+        .about-page-content {
+            max-width: 1000px;
+            margin: 0 auto;
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 16px;
+        }
+
+        .about-page-content p {
+            margin-bottom: 20px;
+        }
+
+        .about-page-content strong {
+            color: var(--yellow);
+        }
+
+        /* ===== ФУТЕР ===== */
+        .footer {
+            background: linear-gradient(180deg, #0a0a0a 0%, #000000 100%);
+            border-top: 3px solid var(--yellow);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-column h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--yellow);
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 2px;
+            background: var(--gradient-yellow);
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+
+        .footer-column p {
+            color: var(--text-light);
+            font-size: 14px;
+            line-height: 1.8;
+            margin-bottom: 10px;
+        }
+
+        .footer-column a {
+            color: var(--text-light);
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: var(--transition);
+            font-size: 14px;
+        }
+
+        .footer-column a:hover {
+            color: var(--yellow);
+            transform: translateX(5px);
+        }
+
+        .footer-column .phone-link {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--yellow);
+        }
+
+        .footer-column .email-link {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: #1a1a1a;
+            border: 2px solid #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            text-decoration: none;
+            color: var(--text-light);
+            font-size: 18px;
+        }
+
+        .social-link:hover {
+            border-color: var(--yellow);
+            background: var(--yellow);
+            color: var(--black);
+            transform: translateY(-5px) rotate(5deg);
+            box-shadow: 0 10px 20px rgba(255, 215, 0, 0.3);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #222;
+            padding-top: 30px;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+        }
+
+        /* ===== АДАПТИВ ===== */
+        @media (max-width: 1400px) {
+            .header .container {
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header .container {
+                flex-direction: column;
+                gap: 10px;
+                text-align: center;
+                min-width: auto;
+            }
+            .logo-wrapper {
+                justify-content: center;
+            }
+            .header-info {
+                justify-content: flex-start;
+                flex-direction: row;
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                width: 100%;
+                padding-bottom: 5px;
+            }
+            .main-nav {
+                overflow-x: auto;
+            }
+            .main-nav .container {
+                justify-content: flex-start;
+                padding: 0;
+            }
+            .main-nav a {
+                padding: 12px 15px;
+                font-size: 12px;
+            }
+            .hero h2 {
+                font-size: 32px;
+            }
+            .hero h2 .highlight {
+                font-size: 26px;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .form-container {
+                padding: 30px 20px;
+            }
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+            .price-hero h2 {
+                font-size: 28px;
+            }
+            .price-section .section-title {
+                font-size: 24px;
+            }
+            .price-table {
+                font-size: 13px;
+                min-width: 500px;
+            }
+            .price-table thead th,
+            .price-table tbody td {
+                padding: 10px 12px;
+            }
+            .info-block {
+                padding: 20px;
+            }
+            .main-tables .section-title {
+                font-size: 24px;
+            }
+            .main-table {
+                font-size: 13px;
+                min-width: 400px;
+            }
+            .main-table thead th,
+            .main-table tbody td {
+                padding: 10px 12px;
+            }
+            .catalog-grid,
+            .projects-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 20px;
+            }
+            .catalog-hero h2,
+            .projects-hero h2,
+            .about-hero h2 {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero {
+                padding: 60px 0;
+            }
+            .hero h2 {
+                font-size: 26px;
+            }
+            .btn-primary {
+                padding: 15px 30px;
+                font-size: 14px;
+            }
+            .main-nav a {
+                padding: 10px 12px;
+                font-size: 11px;
+            }
+            .price-hero h2 {
+                font-size: 22px;
+            }
+            .price-table {
+                font-size: 12px;
+                min-width: 400px;
+            }
+            .price-table thead th,
+            .price-table tbody td {
+                padding: 8px 10px;
+            }
+            .main-table {
+                font-size: 12px;
+                min-width: 350px;
+            }
+            .main-table thead th,
+            .main-table tbody td {
+                padding: 8px 10px;
+            }
+            .main-table .highlight-number {
+                font-size: 15px;
+            }
+            .catalog-grid,
+            .projects-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .catalog-hero h2,
+            .projects-hero h2,
+            .about-hero h2 {
+                font-size: 22px;
+            }
+        }
+
+        /* ===== АНИМАЦИЯ ЗАГРУЗКИ ===== */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: var(--black);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            transition: opacity 0.5s ease;
+        }
+
+        .loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .loader-spinner {
+            width: 50px;
+            height: 50px;
+            border: 3px solid var(--medium-gray);
+            border-top-color: var(--yellow);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* ===== КНОПКА НАВЕРХ ===== */
+        .scroll-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-yellow);
+            color: var(--black);
+            border: none;
+            border-radius: 50%;
+            font-size: 24px;
+            cursor: pointer;
+            box-shadow: var(--shadow-yellow);
+            transition: var(--transition);
+            opacity: 0;
+            transform: translateY(20px);
+            z-index: 1000;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .scroll-top:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        /* ===== СКРЫТИЕ СТРАНИЦ ПРИ ПЕРЕКЛЮЧЕНИИ ===== */
+        .page-hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== ЗАГРУЗЧИК ===== -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- ===== ВОДЯНЫЕ ЗНАКИ ===== -->
+    <div class="watermark watermark-1">САЙТ В РАЗРАБОТКЕ</div>
+    <div class="watermark watermark-2">САЙТ В РАЗРАБОТКЕ</div>
+    <div class="watermark watermark-3">САЙТ В РАЗРАБОТКЕ</div>
+
+    <!-- ===== КНОПКА НАВЕРХ ===== -->
+    <button class="scroll-top" id="scrollTopBtn" aria-label="Наверх">↑</button>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-wrapper" onclick="navigateTo('home')">
+                <div class="logo-icon">Б</div>
+                <div class="logo-text">
+                    <h1>БИОТОП<span class="yellow">АГРО</span></h1>
+                </div>
+            </div>
+            <div class="header-info">
+                <div class="header-info-item">
+                    <span class="icon">🚜</span>
+                    <span>Оборудование для сельского хозяйства</span>
+                </div>
+                <div class="header-info-item">
+                    <span class="icon">🌍</span>
+                    <span>Работаем по всей России, странам СНГ и Европы</span>
+                </div>
+                <div class="header-info-item">
+                    <span class="icon">🕐</span>
+                    <span>Пн.-Сб. с 8.00 до 19.30</span>
+                </div>
+                <a href="tel:+78312128100" class="header-phone">+7 (831) 212-81-00</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="header-divider"></div>
+
+    <!-- ===== НАВИГАЦИЯ ===== -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <a class="active" data-page="home" onclick="navigateTo('home')">Главная</a>
+            <a data-page="about" onclick="navigateTo('about')">О компании</a>
+            <a data-page="catalog" onclick="navigateTo('catalog')">Каталог</a>
+            <a data-page="projects" onclick="navigateTo('projects')">Проекты линий</a>
+            <a data-page="pricelist" onclick="navigateTo('pricelist')">Прайс лист</a>
+            <a data-page="callback" onclick="openCallbackForm()">Заказать звонок</a>
+        </div>
+    </nav>
+
+    <!-- ===== СТРАНИЦА: ГЛАВНАЯ ===== -->
+    <div class="page active" id="page-home">
+        <section class="hero" id="home">
+            <div class="container">
+                <h2>
+                    Комбикормовые заводы<br>и линии гранулирования
+                    <span class="highlight">под ключ от 30 дней</span>
+                </h2>
+                <div class="hero-subtitle">Проектирование, производство, монтаж, сервис</div>
+                <div class="hero-description">
+                    Узнайте как подобрать оборудование и сократить издержки на производстве
+                </div>
+                <a href="#consult" class="btn-primary" onclick="document.getElementById('consult').scrollIntoView({behavior:'smooth'})">Проконсультироваться</a>
+            </div>
+        </section>
+
+        <!-- ===== БЛОК С ТАБЛИЦАМИ НА ГЛАВНОЙ ===== -->
+        <section class="main-tables" id="main-tables">
+            <div class="container">
+                <h2 class="section-title">Наши достижения в цифрах</h2>
+                <p class="section-subtitle">Мы гордимся результатами и делимся ими с вами</p>
+
+                <!-- Таблица 1 -->
+                <div class="main-table-wrap">
+                    <table class="main-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 30%;">Показатель</th>
+                                <th style="width: 70%;">Значение</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="highlight-number">Более 530</td>
+                                <td class="highlight-text">вариантов оборудования в наличии и под заказ по Российским и Европейским стандартам</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-number">Более 11 лет</td>
+                                <td class="highlight-text">опыт работы наших специалистов, несколько десятков которых ежедневно работают над оборудованием</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-number">Около 1 500</td>
+                                <td class="highlight-text">единиц оборудования произвели за все время работы, в точном соответствии с бюджетом, без лишних деталей</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Таблица 2 -->
+                <div class="main-table-wrap">
+                    <table class="main-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 30%;">Показатель</th>
+                                <th style="width: 70%;">Значение</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="highlight-number">12 месяцев</td>
+                                <td class="highlight-text">гарантия на все оборудования с заменой, ремонтом и возвратом в случае брака</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-number">2 500 кв.м</td>
+                                <td class="highlight-text">производства с 3 ступенями контроля качества: сборки, покраски, работы на холостом ходу</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-number">10 стран</td>
+                                <td class="highlight-text">в СНГ и Европе география уже поставленного нами оборудования</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Таблица 3 -->
+                <div class="main-table-wrap">
+                    <table class="main-table">
+                        <thead>
+                            <tr>
+                                <th style="width: 30%;">Показатель</th>
+                                <th style="width: 70%;">Значение</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="highlight-number">100% экологично</td>
+                                <td class="highlight-text">помогаем перерабатывать органические отходы вносим вклад в сохранение планеты</td>
+                            </tr>
+                            <tr>
+                                <td class="highlight-number">Свыше 500</td>
+                                <td class="highlight-text">клиентов обратилось к нам за 6 лет работы. Постоянно поддерживаем обратную связь для улучшения качества</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <div class="container">
+                <h2 class="section-title">О нашей компании</h2>
+                <div class="about-content">
+                    <p><strong>Наша компания предлагает:</strong></p>
+                    <p>Оснастить Ваше производство оборудованием самого высокого качества и плюс организовать кредитование проектов в Европейских банках. Мы осуществляем проектирование, изготовление, продажа сушильных комплексов, линий гранулирования и брикетирования различных видов биомасс, а также мини комбикормовых комплексов и заводов производительностью от 0,5 до 10тн/час готовой продукции.</p>
+                    <p>Кроме того наша компания осуществляет прямые поставки с республики Беларусь, запчастей для тракторов и навесной техники.</p>
+                    <p>В том числе осуществляем поставки европейского оборудования по гранулированию, измельчению и сушки.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form" id="consult">
+            <div class="container">
+                <div class="form-container">
+                    <h2 class="form-title">Оставьте заявку</h2>
+                    <div class="form-subtitle">Оставьте заявку и наши специалисты свяжутся с вами через несколько минут</div>
+                    
+                    <!-- НОВЫЙ URL ФОРМЫ -->
+                    <form action="https://formspree.io/f/meaqlrjr" method="POST" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя:<span class="required">*</span></label>
+                            <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Эл. почта:<span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Телефон:<span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="comment">Комментарий:</label>
+                            <textarea id="comment" name="comment" placeholder="Опишите, какое оборудование вас интересует..." rows="3"></textarea>
+                        </div>
+                        <div class="form-checkbox">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <label for="agree">Я соглашаюсь на <a href="#" onclick="alert('Политика конфиденциальности: Ваши данные используются только для обработки заявок и не передаются третьим лицам.'); return false;">обработку персональных данных</a></label>
+                        </div>
+                        <input type="hidden" name="_subject" value="Новая заявка с сайта Биотоп Агро">
+                        <button type="submit" class="btn-submit" id="submitBtn">Отправить ››</button>
+                    </form>
+
+                    <div class="success-message" id="successMessage">
+                        <span class="checkmark">✅</span>
+                        <p>Спасибо за заявку!<br>Мы свяжемся с вами в ближайшее время.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== СТРАНИЦА: О КОМПАНИИ ===== -->
+    <div class="page" id="page-about">
+        <section class="about-hero">
+            <div class="container">
+                <h2>
+                    О компании<br/>
+                    <span class="highlight">Биотоп Агро</span>
+                </h2>
+                <p>Более 11 лет опыта в проектировании и производстве оборудования</p>
+            </div>
+        </section>
+
+        <section class="about-page-section">
+            <div class="container">
+                <div class="about-page-content">
+                    <p><strong>Биотоп Агро</strong> — это команда профессионалов, объединенных общей целью: сделать производство комбикормов и гранул доступным, эффективным и экологичным.</p>
+                    <p>Мы предлагаем полный цикл услуг: от проектирования до монтажа и сервисного обслуживания. Наши специалисты имеют более 11 лет опыта и ежедневно работают над созданием надежного и производительного оборудования.</p>
+                    <p>За время работы мы произвели около 1 500 единиц оборудования, которое успешно работает в 10 странах мира. Мы гордимся тем, что помогаем аграриям и переработчикам по всей России, странам СНГ и Европы.</p>
+                    <p>Наша философия — это сочетание высокого качества, инновационных решений и индивидуального подхода к каждому клиенту. Мы строим долгосрочные партнерские отношения и всегда открыты для новых проектов.</p>
+                    <p><strong>Наши преимущества:</strong></p>
+                    <p>✔ Проектирование и производство под ключ<br>
+                    ✔ Гарантия 12 месяцев на всё оборудование<br>
+                    ✔ Собственное производство площадью 2 500 кв.м<br>
+                    ✔ Работаем по всей России, СНГ и Европе<br>
+                    ✔ Индивидуальный подход к каждому клиенту</p>
+                    
+                    <div style="text-align: center; margin-top: 40px;">
+                        <a href="#consult" class="btn-primary" onclick="navigateTo('home'); setTimeout(()=>document.getElementById('consult').scrollIntoView({behavior:'smooth'}), 200); return false;">Получить консультацию</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== СТРАНИЦА: КАТАЛОГ ===== -->
+    <div class="page" id="page-catalog">
+        <section class="catalog-hero">
+            <div class="container">
+                <h2>
+                    Каталог<br/>
+                    <span class="highlight">оборудования</span>
+                </h2>
+                <p>Комбикормовые заводы и линии гранулирования под ключ от 30 дней</p>
+            </div>
+        </section>
+
+        <section class="catalog-section">
+            <div class="container">
+                <div class="catalog-grid">
+                    <div class="catalog-item">
+                        <span class="icon">⚙️</span>
+                        <h3>Линии гранулирования</h3>
+                        <p>Полный комплекс оборудования для производства гранул из биомассы, комбикормов и других материалов.</p>
+                        <button class="btn-order" onclick="openOrderForm('Линии гранулирования')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">🔩</span>
+                        <h3>Пресс грануляторы</h3>
+                        <p>Высокопроизводительные грануляторы с матрицами различного диаметра для любых задач.</p>
+                        <button class="btn-order" onclick="openOrderForm('Пресс грануляторы')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">🏭</span>
+                        <h3>Комбикормовые мини заводы</h3>
+                        <p>Компактные решения для производства комбикормов мощностью от 0,5 до 10 тонн в час.</p>
+                        <button class="btn-order" onclick="openOrderForm('Комбикормовые мини заводы')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">📦</span>
+                        <h3>Брикетировщики и линии брикетирования</h3>
+                        <p>Оборудование для производства топливных брикетов из опилок, соломы и других отходов.</p>
+                        <button class="btn-order" onclick="openOrderForm('Брикетировщики')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">🌡️</span>
+                        <h3>Сушильные комплексы</h3>
+                        <p>Эффективные сушилки для сырья с различной влажностью, производительностью до 10 тонн в час.</p>
+                        <button class="btn-order" onclick="openOrderForm('Сушильные комплексы')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">🔨</span>
+                        <h3>Дробилки</h3>
+                        <p>Молотковые и роторные дробилки для измельчения зерна, опилок, соломы и других материалов.</p>
+                        <button class="btn-order" onclick="openOrderForm('Дробилки')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">➡️</span>
+                        <h3>Транспортеры</h3>
+                        <p>Ленточные, винтовые и цепные конвейеры для перемещения сырья и готовой продукции.</p>
+                        <button class="btn-order" onclick="openOrderForm('Транспортеры')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">⬆️</span>
+                        <h3>Нории</h3>
+                        <p>Ковшовые элеваторы для вертикального транспортирования зерна, гранул и других сыпучих материалов.</p>
+                        <button class="btn-order" onclick="openOrderForm('Нории')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">❄️</span>
+                        <h3>Охладительные колонны</h3>
+                        <p>Оборудование для охлаждения горячих гранул после пресс-гранулятора до безопасной температуры.</p>
+                        <button class="btn-order" onclick="openOrderForm('Охладительные колонны')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">🛢️</span>
+                        <h3>Бункера готовой продукции и циклоны</h3>
+                        <p>Ёмкости для хранения и системы аспирации для очистки воздуха от пыли.</p>
+                        <button class="btn-order" onclick="openOrderForm('Бункера и циклоны')">Запросить КП</button>
+                    </div>
+                    <div class="catalog-item">
+                        <span class="icon">🚪</span>
+                        <h3>Шлюзовые затворы и реечные задвижки</h3>
+                        <p>Запорная арматура для дозирования и перекрытия потоков сыпучих материалов.</p>
+                        <button class="btn-order" onclick="openOrderForm('Шлюзовые затворы')">Запросить КП</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== СТРАНИЦА: ПРОЕКТЫ ЛИНИЙ ===== -->
+    <div class="page" id="page-projects">
+        <section class="projects-hero">
+            <div class="container">
+                <h2>
+                    Проекты<br/>
+                    <span class="highlight">линий</span>
+                </h2>
+                <p>Готовые решения для вашего производства</p>
+            </div>
+        </section>
+
+        <section class="projects-section">
+            <div class="container">
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <span class="icon">🌾</span>
+                        <h3>Линии гранулирования биомасс в составе с сушильным комплексом</h3>
+                        <p>Полный цикл переработки биомассы: сушка, измельчение, гранулирование. Подходит для опилок, соломы, лузги и других видов сырья.</p>
+                        <button class="btn-order" onclick="openOrderForm('Линии гранулирования биомасс')">Узнать стоимость</button>
+                    </div>
+                    <div class="project-card">
+                        <span class="icon">🏗️</span>
+                        <h3>Мини завод по производству комбикорма</h3>
+                        <p>Компактное решение для производства рассыпного и гранулированного комбикорма мощностью от 0,5 до 5 тонн в час. Включает все необходимые узлы: дробилку, смеситель, дозаторы, гранулятор и охлаждающую колонну.</p>
+                        <button class="btn-order" onclick="openOrderForm('Мини завод по производству комбикорма')">Узнать стоимость</button>
+                    </div>
+                    <div class="project-card">
+                        <span class="icon">⚡</span>
+                        <h3>Линия гранулирования комбикорма</h3>
+                        <p>Высокопроизводительная линия для гранулирования комбикормов с возможностью ввода жидких и сыпучих добавок. Производительность до 10 тонн в час.</p>
+                        <button class="btn-order" onclick="openOrderForm('Линия гранулирования комбикорма')">Узнать стоимость</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== СТРАНИЦА: ПРАЙС-ЛИСТ ===== -->
+    <div class="page" id="page-pricelist">
+        <section class="price-hero">
+            <div class="container">
+                <h2>
+                    Прайс-лист<br/>
+                    <span class="highlight">на оборудование</span>
+                </h2>
+                <p>Актуальные цены на смесители, весы, дозаторы и другое оборудование</p>
+            </div>
+        </section>
+
+        <section class="price-section">
+            <div class="container">
+                <!-- Блок 1: Смесители -->
+                <h3 class="section-title">1. Смесители вертикальные шнековые (СВШ)</h3>
+                <p class="section-desc">Модели с шнеком ввода добавок (Ш) предназначены для ввода жидких и сыпучих компонентов.</p>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th>Марка</th>
+                                <th>Тип / Особенность</th>
+                                <th>Мощность, кВт</th>
+                                <th>Объём, м³</th>
+                                <th>Цена, руб.</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>СВШ-1,5</td><td>Базовая модель</td><td>1,5</td><td>1,1</td><td class="price">86 000</td></tr>
+                            <tr><td>СВШ-1,5Ш</td><td>Шнек ввода добавок</td><td>1,87</td><td>1,1</td><td class="price">100 000</td></tr>
+                            <tr><td>СВШ-2,2</td><td>Базовая модель</td><td>2,2</td><td>2,3</td><td class="price">98 000</td></tr>
+                            <tr><td>СВШ-2,2Ш</td><td>Шнек ввода добавок</td><td>2,57</td><td>2,3</td><td class="price">115 000</td></tr>
+                            <tr><td>СВШ-3</td><td>Базовая модель</td><td>3,0</td><td>3,7</td><td class="price">123 000</td></tr>
+                            <tr><td>СВШ-3Ш</td><td>Шнек ввода добавок</td><td>3,37</td><td>3,9</td><td class="price">140 000</td></tr>
+                            <tr><td>СВШ-5,5Ш</td><td>Шнек ввода добавок</td><td>5,87</td><td>5,0</td><td class="price">150 000</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Блок 2: Весы -->
+                <h3 class="section-title">2. Весы и дозаторы</h3>
+                <p class="section-desc">Электронные и механические весы, весовые дозаторы компонентов.</p>
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <thead>
+                            <tr>
+                                <th>Тип оборудования</th>
+                                <th>Нагрузка (max), кг</th>
+                                <th>Цена, руб.</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Весы электронные</td><td>3 000</td><td class="price">65 000</td></tr>
+                            <tr><td>Весы механические</td><td>3 000</td><td class="note">— по запросу</td></tr>
+                            <tr><td>ЭВДУ (Электронные весы)</td><td>6 000</td><td class="price">60 000</td></tr>
+                            <tr><td>Весовой дозатор компонентов ВДК-50</td><td>100</td><td class="price">150 000</td></tr>
+                        </tbody>
+                    </table>
+                    <div style="padding: 10px 18px 18px; color: var(--light-gray); font-size: 13px;">
+                        <span class="note">* ЭВДУ — расшифровывается как «Электронные весы дозирующие универсальные» (нагрузка 6000 кг).</span>
+                    </div>
+                </div>
+
+                <!-- Блок 3: Контакты -->
+                <h3 class="section-title">Контактная информация</h3>
+                <div class="info-block">
+                    <p><strong>Компания:</strong> Биотоп-Агро</p>
+                    <p><strong>Направление:</strong> Оборудование для производства кормов и транспортировки зерна, мини-заводы для гранулирования комбикорма.</p>
+                    <p><strong>Адрес:</strong> 607220, г. Арзамас, рп. Выездное, ул. Пушкина 117</p>
+                    <div class="phone-list">
+                        <a href="tel:+78312128100">+7 (831) 212-81-00</a>
+                        <a href="tel:+79108833992">+7 (910) 88-33-99-2</a>
+                    </div>
+                    <div style="margin-top: 20px;">
+                        <a href="#consult" class="btn-primary" onclick="navigateTo('home'); setTimeout(()=>document.getElementById('consult').scrollIntoView({behavior:'smooth'}), 200); return false;" style="padding: 12px 30px; font-size: 14px;">Получить КП на оборудование</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ===== ФУТЕР ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <p>Работаем по всей России,<br>странам СНГ и Европы</p>
+                    <a href="tel:+78312128100" class="phone-link">+7 (831) 212-81-00</a>
+                    <a href="mailto:info@biotop-agro.ru" class="email-link">info@biotop-agro.ru</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Немного о нас</h3>
+                    <p>Проектируем, производим, устанавливаем и обслуживаем комбикормовые заводы и линии гранулирования под ключ</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Обратный звонок</h3>
+                    <a href="#" onclick="openCallbackForm(); return false;">Обратный звонок ››</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Мы в соцсетях</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" title="Facebook">📘</a>
+                        <a href="#" class="social-link" title="Instagram">📸</a>
+                        <a href="#" class="social-link" title="YouTube">📺</a>
+                        <a href="#" class="social-link" title="Telegram">✈️</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                © 2024 Биотоп Агро. Все права защищены. Разработка сайта: Биотоп Агро
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ===== УНИКАЛЬНЫЕ МЕТА-ТЕГИ ДЛЯ КАЖДОЙ СТРАНИЦЫ =====
+        const metaData = {
+            home: {
+                title: 'Биотоп Агро — Комбикормовые заводы и линии гранулирования под ключ',
+                description: 'Проектирование, производство и монтаж комбикормовых заводов и линий гранулирования под ключ. Оборудование для сельского хозяйства. Прайс-лист.',
+                keywords: 'комбикормовый завод, линия гранулирования, оборудование для сельского хозяйства, смесители, весы, дозаторы, Биотоп Агро'
+            },
+            about: {
+                title: 'О компании Биотоп Агро — 11 лет опыта в производстве оборудования для сельского хозяйства',
+                description: 'Узнайте больше о компании Биотоп Агро: история, команда, производственные мощности. Проектирование и производство комбикормовых заводов под ключ.',
+                keywords: 'о компании, производство оборудования, комбикормовый завод, гранулятор, Биотоп Агро'
+            },
+            catalog: {
+                title: 'Каталог оборудования — комбикормовые заводы, грануляторы, дробилки, сушилки',
+                description: 'Полный каталог оборудования для производства комбикормов и гранул: грануляторы, дробилки, смесители, сушилки, транспортеры, нории.',
+                keywords: 'каталог, гранулятор, дробилка, смеситель, сушилка, транспортер, нория, комбикормовый завод'
+            },
+            pricelist: {
+                title: 'Прайс-лист на оборудование — актуальные цены 2024 | Биотоп Агро',
+                description: 'Актуальные цены на смесители, весы, дозаторы и другое оборудование для комбикормовых заводов. Полный прайс-лист с характеристиками.',
+                keywords: 'прайс-лист, цены, смеситель, весы, дозатор, оборудование для кормов, Биотоп Агро'
+            },
+            projects: {
+                title: 'Проекты линий гранулирования и комбикормовых заводов под ключ',
+                description: 'Готовые решения и проекты линий гранулирования, комбикормовых мини-заводов. Примеры реализованных проектов под ключ от 30 дней.',
+                keywords: 'проекты, линии гранулирования, комбикормовый завод под ключ, мини завод, Биотоп Агро'
+            }
+        };
+
+        function updateMetaTags(page) {
+            const data = metaData[page] || metaData.home;
+            document.title = data.title;
+            document.querySelector('meta[name="description"]').content = data.description;
+            document.querySelector('meta[name="keywords"]').content = data.keywords;
+            document.querySelector('meta[property="og:title"]').content = data.title;
+            document.querySelector('meta[property="og:description"]').content = data.description;
+            
+            // Обновляем canonical URL
+            const canonical = document.querySelector('link[rel="canonical"]');
+            const baseUrl = 'https://biotop-agro.ru/';
+            canonical.href = page === 'home' ? baseUrl : baseUrl + page;
+        }
+
+        // ===== РОУТИНГ =====
+        function navigateTo(page) {
+            // Прокручиваем вверх
+            window.scrollTo(0, 0);
+            document.documentElement.scrollTop = 0;
+            document.body.scrollTop = 0;
+            
+            // Скрыть все страницы
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            
+            // Показать нужную
+            const targetPage = document.getElementById('page-' + page);
+            if (targetPage) {
+                targetPage.classList.add('active');
+            }
+            
+            // Обновить навигацию
+            document.querySelectorAll('.main-nav a').forEach(link => {
+                link.classList.remove('active');
+                if (link.dataset.page === page) {
+                    link.classList.add('active');
+                }
+            });
+            
+            // Обновить мета-теги
+            updateMetaTags(page);
+            
+            // Обновить URL
+            if (history.pushState) {
+                const newUrl = page === 'home' ? '/' : '/' + page;
+                history.pushState({ page: page }, '', newUrl);
+            }
+            
+            // Прокручиваем вверх повторно
+            setTimeout(function() {
+                window.scrollTo(0, 0);
+                document.documentElement.scrollTop = 0;
+                document.body.scrollTop = 0;
+            }, 10);
+            
+            // Если перешли на главную - активируем анимации
+            if (page === 'home') {
+                setTimeout(animateOnScroll, 150);
+            }
+        }
+
+        // ===== ОТКРЫТИЕ ФОРМЫ ОБРАТНОГО ЗВОНКА =====
+        function openCallbackForm() {
+            navigateTo('home');
+            setTimeout(() => {
+                const consultSection = document.getElementById('consult');
+                if (consultSection) {
+                    const navHeight = document.querySelector('.main-nav').offsetHeight;
+                    const targetPosition = consultSection.getBoundingClientRect().top + window.pageYOffset - navHeight - 20;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                    
+                    // Заполняем поле комментария
+                    const commentField = document.getElementById('comment');
+                    if (commentField && !commentField.value) {
+                        commentField.value = 'Заказ обратного звонка';
+                    }
+                }
+            }, 200);
+        }
+
+        // ===== ОТКРЫТИЕ ФОРМЫ С КОНКРЕТНЫМ ОБОРУДОВАНИЕМ =====
+        function openOrderForm(equipment) {
+            navigateTo('home');
+            setTimeout(() => {
+                const consultSection = document.getElementById('consult');
+                if (consultSection) {
+                    const navHeight = document.querySelector('.main-nav').offsetHeight;
+                    const targetPosition = consultSection.getBoundingClientRect().top + window.pageYOffset - navHeight - 20;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                    
+                    // Заполняем поле комментария
+                    const commentField = document.getElementById('comment');
+                    if (commentField) {
+                        commentField.value = 'Интересует оборудование: ' + equipment;
+                    }
+                }
+            }, 200);
+        }
+
+        // Обработка кнопок назад/вперед
+        window.addEventListener('popstate', function(e) {
+            if (e.state && e.state.page) {
+                navigateTo(e.state.page);
+            } else {
+                navigateTo('home');
+            }
+        });
+
+        // ===== ЗАГРУЗЧИК =====
+        window.addEventListener('load', function() {
+            document.getElementById('loader').classList.add('hidden');
+            
+            // Определяем страницу из URL
+            const path = window.location.pathname;
+            let page = 'home';
+            if (path.includes('pricelist')) page = 'pricelist';
+            else if (path.includes('catalog')) page = 'catalog';
+            else if (path.includes('projects')) page = 'projects';
+            else if (path.includes('about')) page = 'about';
+            
+            navigateTo(page);
+            
+            // Запускаем анимации
+            setTimeout(animateOnScroll, 300);
+        });
+
+        // ===== АНИМАЦИЯ ПРИ СКРОЛЛЕ =====
+        function animateOnScroll() {
+            // Простая анимация для таблиц
+            const tables = document.querySelectorAll('.main-table-wrap');
+            tables.forEach((table, index) => {
+                table.style.opacity = '0';
+                table.style.transform = 'translateY(30px)';
+                setTimeout(() => {
+                    table.style.transition = 'all 0.6s ease-out';
+                    table.style.opacity = '1';
+                    table.style.transform = 'translateY(0)';
+                }, 100 + index * 150);
+            });
+        }
+
+        // ===== КНОПКА НАВЕРХ =====
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+        
+        scrollTopBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ===== ФОРМА =====
+        const form = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+        const phoneInput = document.getElementById('phone');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = phoneInput.value.trim();
+            const agree = document.getElementById('agree').checked;
+            
+            if (!name || !email || !phone) {
+                alert('Пожалуйста, заполните все обязательные поля');
+                return;
+            }
+            
+            if (!email.includes('@')) {
+                alert('Пожалуйста, введите корректный email');
+                return;
+            }
+            
+            if (!agree) {
+                alert('Пожалуйста, согласитесь на обработку персональных данных');
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Отправка...';
+
+            fetch(form.action, {
+                method: 'POST',
+                body: new FormData(form),
+                headers: { 'Accept': 'application/json' }
+            })
+            .then(response => {
+                if (response.ok) {
+                    form.reset();
+                    form.style.display = 'none';
+                    successMessage.classList.add('show');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Отправить ››';
+                } else {
+                    alert('Произошла ошибка. Попробуйте еще раз.');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = 'Отправить ››';
+                }
+            })
+            .catch(() => {
+                alert('Произошла ошибка. Попробуйте еще раз.');
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Отправить ››';
+            });
+        });
+
+        // Маска для телефона
+        phoneInput.addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\D/g, '');
+            if (value.length > 0) {
+                if (value[0] === '7' || value[0] === '8') {
+                    value = value.substring(1);
+                }
+                if (value.length > 0) {
+                    let formatted = '+7 (';
+                    if (value.length > 0) formatted += value.substring(0, 3);
+                    if (value.length >= 3) formatted += ') ';
+                    if (value.length > 3) formatted += value.substring(3, 6);
+                    if (value.length >= 6) formatted += '-';
+                    if (value.length > 6) formatted += value.substring(6, 8);
+                    if (value.length >= 8) formatted += '-';
+                    if (value.length > 8) formatted += value.substring(8, 10);
+                    e.target.value = formatted;
+                }
+            }
+        });
+
+        // ===== ПЛАВНАЯ ПРОКРУТКА ДЛЯ ЯКОРНЫХ ССЫЛОК =====
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#' || href === '#consult' && !document.getElementById('page-home').classList.contains('active')) {
+                    // Если ссылка на форму, но мы не на главной - переходим на главную
+                    if (href === '#consult' && !document.getElementById('page-home').classList.contains('active')) {
+                        e.preventDefault();
+                        navigateTo('home');
+                        setTimeout(() => {
+                            const target = document.querySelector(href);
+                            if (target) {
+                                const navHeight = document.querySelector('.main-nav').offsetHeight;
+                                const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 20;
+                                window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                            }
+                        }, 200);
+                        return;
+                    }
+                    return;
+                }
+                e.preventDefault();
+                const target = document.querySelector(href);
+                if (target) {
+                    const navHeight = document.querySelector('.main-nav').offsetHeight;
+                    const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - navHeight - 20;
+                    window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+                }
+            });
+        });
+
+        console.log('🚀 Биотоп Агро SPA приложение загружено!');
+        console.log('📄 Уникальные мета-теги для каждой страницы:');
+        console.log('   - Главная: ' + metaData.home.title);
+        console.log('   - О компании: ' + metaData.about.title);
+        console.log('   - Каталог: ' + metaData.catalog.title);
+        console.log('   - Прайс-лист: ' + metaData.pricelist.title);
+        console.log('   - Проекты: ' + metaData.projects.title);
+        console.log('✨ Добавлены кнопки "Запросить КП" в каталоге и проектах');
+        console.log('📝 Добавлено согласие на обработку данных в форму');
+        console.log('📝 Добавлено поле "Комментарий" в форму');
+        console.log('🔗 Кнопка "Заказать звонок" теперь открывает форму');
+        console.log('💧 Добавлены 3 водяных знака "САЙТ В РАЗРАБОТКЕ"');
+        console.log('📬 Новый URL формы: https://formspree.io/f/meaqlrjr');
+    </script>
+
+</body>
+</html>
